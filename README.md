@@ -1,5 +1,5 @@
 # Проектная работа: «Посмотри в окно»
-**Ссылка на репозиторий:** https://github.com/sevaakhverdieva-sketch/posmotri-v-okno-ad 
+**Ссылка на репозиторий:** https://github.com/sevaakhverdieva-sketch/posmotri-v-okno-ad
 Учебный проект, выполненный в рамках курса «Веб-разработчик» в Яндекс Практикуме.
 
 ## Функциональность
